@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# AWS SAM build artifacts
+.aws-sam/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

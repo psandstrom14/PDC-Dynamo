@@ -1,0 +1,87 @@
+
+[
+  {
+    "storeId": "provo",
+    "itemId": "glazed",
+    "name": "Original Glazed Donut",
+    "price": "1.99",
+    "imageUrl": "https://example.com/glazed.jpg"
+  },
+  {
+    "storeId": "provo",
+    "itemId": "maple-bar",
+    "name": "Maple Bar",
+    "price": "2.49",
+    "imageUrl": "https://example.com/maple-bar.jpg"
+  },
+  {
+    "storeId": "provo",
+    "itemId": "boston-cream",
+    "name": "Boston Cream Donut",
+    "price": "2.79",
+    "imageUrl": "https://example.com/boston-cream.jpg"
+  },
+  {
+    "storeId": "provo",
+    "itemId": "chocolate-frosted",
+    "name": "Chocolate Frosted Donut",
+    "price": "2.29",
+    "imageUrl": "https://example.com/chocolate-frosted.jpg"
+  },
+  {
+    "storeId": "provo",
+    "itemId": "strawberry-sprinkle",
+    "name": "Strawberry Sprinkle Donut",
+    "price": "2.49",
+    "imageUrl": "https://example.com/strawberry-sprinkle.jpg"
+  },
+  {
+    "storeId": "provo",
+    "itemId": "apple-fritter",
+    "name": "Apple Fritter",
+    "price": "2.99",
+    "imageUrl": "https://example.com/apple-fritter.jpg"
+  },
+  {
+    "storeId": "chicago",
+    "itemId": "glazed",
+    "name": "Original Glazed Donut",
+    "price": "2.19",
+    "imageUrl": "https://example.com/glazed.jpg"
+  },
+  {
+    "storeId": "chicago",
+    "itemId": "old-fashioned",
+    "name": "Old Fashioned Donut",
+    "price": "2.49",
+    "imageUrl": "https://example.com/old-fashioned.jpg"
+  },
+  {
+    "storeId": "chicago",
+    "itemId": "chocolate-cake",
+    "name": "Chocolate Cake Donut",
+    "price": "2.79",
+    "imageUrl": "https://example.com/chocolate-cake.jpg"
+  },
+  {
+    "storeId": "chicago",
+    "itemId": "jelly-filled",
+    "name": "Raspberry Jelly-Filled Donut",
+    "price": "2.99",
+    "imageUrl": "https://example.com/jelly-filled.jpg"
+  },
+  {
+    "storeId": "chicago",
+    "itemId": "blueberry",
+    "name": "Blueberry Glazed Donut",
+    "price": "2.89",
+    "imageUrl": "https://example.com/blueberry.jpg"
+  },
+  {
+    "storeId": "chicago",
+    "itemId": "cinnamon-roll",
+    "name": "Cinnamon Roll Donut",
+    "price": "3.29",
+    "imageUrl": "https://example.com/cinnamon-roll.jpg"
+  }
+]

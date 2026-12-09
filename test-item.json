@@ -1,0 +1,18 @@
+
+{
+  "storeId": {
+    "S": "provo"
+  },
+  "itemId": {
+    "S": "glazed"
+  },
+  "name": {
+    "S": "Glazed Donut"
+  },
+  "price": {
+    "N": "1.99"
+  },
+  "imageUrl": {
+    "S": "https://example.com/glazed.jpg"
+  }
+}
